@@ -33,8 +33,8 @@
       <div class="container hero-grid">
         <div>
           <span class="eyebrow">AI's hidden footprint</span>
-          <h1>Every prompt has a <em>physical</em> cost.</h1>
-          <p class="lede">Chatbots, image generators and AI study tools feel easy to use. But every answer is computed in a data center that runs on electricity and is cooled by water, and that need is growing faster than almost anything else on our planet.</p>
+          <h1>Every prompt has to run <em>somewhere</em>.</h1>
+          <p class="lede">Chatbots and AI study tools feel weightless. You type, it answers. But every answer gets computed in a real building that runs on electricity and is cooled with water, and there are a lot more of those buildings than there were a few years ago.</p>
           <div class="btn-row">
             <a class="btn btn-primary" href="#calculator">Calculate your footprint</a>
             <a class="btn btn-ghost" href="#explore">Explore the issue &rarr;</a>
@@ -48,29 +48,28 @@
     <section class="section">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">The problem at a glance</span>
           <h2>Where "the cloud" actually is</h2>
-          <p>When people say "the cloud," they really mean huge buildings full of computers. AI has those computers working a lot harder than they used to.</p>
+          <p>"The cloud" is just a bunch of giant warehouses full of computers. AI has those computers working way harder than they used to.</p>
         </div>
         <div class="stats reveal">
           <div class="stat stat-energy">
             <div class="stat-num">~415 <small>TWh</small></div>
-            <p>Electricity used by data centers around the world in 2024. That's about 1.5% of all the electricity used on Earth.</p>
+            <p>What data centers used worldwide in 2024, about 1.5% of all the electricity on Earth.</p>
             <span class="src">IEA, 2025</span>
           </div>
           <div class="stat stat-energy">
-            <div class="stat-num">2&times;</div>
-            <p>Data center electricity use is expected to double by 2030, mostly because of AI.</p>
+            <div class="stat-num">2&times;+</div>
+            <p>Where that's headed by 2030, mostly because of AI.</p>
             <span class="src">IEA, 2025</span>
           </div>
           <div class="stat stat-energy">
             <div class="stat-num">Up to 12<small>%</small></div>
-            <p>How much of all U.S. electricity data centers could be using by 2028. In 2023 it was 4.4%.</p>
+            <p>The share of U.S. electricity data centers could be using by 2028. It was 4.4% in 2023.</p>
             <span class="src">Lawrence Berkeley National Lab, 2024</span>
           </div>
           <div class="stat stat-water">
             <div class="stat-num">~500 <small>mL</small></div>
-            <p>Water for every 10 to 50 GPT-3 responses, about one water bottle, based on a 2023 estimate. Newer models are more efficient, so this is the high end.</p>
+            <p>About one water bottle for every 10 to 50 chatbot responses (a 2023 estimate, so newer models may use less).</p>
             <span class="src">Li et al., 2023</span>
           </div>
         </div>
@@ -81,26 +80,25 @@
     <section class="section section-dark">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Behind the screen</span>
           <h2>What happens when you hit enter</h2>
-          <p>Asking a chatbot something only takes a few seconds, but a lot has to happen on the other end for you to get an answer.</p>
+          <p>It takes a few seconds on your end. Here's what's going on at the other end.</p>
         </div>
         <div class="steps reveal">
           <div class="step">
             <h3>You send a prompt</h3>
-            <p>Your question gets sent over the internet to a data center, which could be hundreds of miles away.</p>
+            <p>It travels to a data center that might be hundreds of miles away.</p>
           </div>
           <div class="step">
             <h3>GPUs do the math</h3>
-            <p>Special chips run billions of calculations to come up with each word of the answer. This uses a lot more electricity than a regular web search.</p>
+            <p>Specialized chips run billions of calculations to put together each word. A long answer can use a lot more power than a Google search.</p>
           </div>
           <div class="step">
             <h3>The chips get hot</h3>
-            <p>Almost all of that electricity ends up as heat. To keep the servers from overheating, data centers use cooling systems, and a lot of them do it by evaporating fresh water.</p>
+            <p>Basically all that electricity turns into heat. A lot of data centers deal with it by evaporating fresh water.</p>
           </div>
           <div class="step">
-            <h3>Power plants keep it running</h3>
-            <p>The electricity has to come from somewhere. In a lot of places that still means burning fossil fuels, which releases CO&#8322;.</p>
+            <h3>Something has to make the power</h3>
+            <p>In a lot of places that's still gas or coal.</p>
           </div>
         </div>
       </div>
@@ -110,9 +108,8 @@
     <section class="section" id="calculator">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Interactive</span>
           <h2>How much does your AI use add up to?</h2>
-          <p>Use the sliders to estimate how much electricity and water your AI use takes over a semester. One prompt by itself doesn't use much. The problem is when millions of students are doing it every day.</p>
+          <p>Mess with the sliders to see what your AI use looks like over a semester. Your number will be small. Multiply it by a whole campus and it isn't.</p>
         </div>
 
         <div class="calc reveal" id="calc">
@@ -129,7 +126,7 @@
               <label for="students">Students on your campus <output id="students-out">20,000</output></label>
               <input type="range" id="students" min="1000" max="60000" step="1000" value="20000">
             </div>
-            <p class="calc-note">These estimates use 0.3 to 3 watt-hours and 10 to 50 mL of water per response, based on published research. The real numbers depend on the AI model, the data center and where it is, so we give a range instead of one number. These are older, higher estimates. Google's 2025 figure for one Gemini text prompt is much lower (about 0.24 Wh and 0.26 mL), so think of this as a worst case.</p>
+            <p class="calc-note">Nobody knows the exact energy or water cost of a single prompt, and companies mostly don't say. So we used a range from published research (0.3 to 3 Wh and 10 to 50 mL per response) instead of pretending to know the exact number. Google did put out a figure in 2025 for one Gemini text prompt (about 0.24 Wh and 0.26 mL), which is lower than our range, so think of these as upper-end estimates.</p>
           </div>
           <div class="calc-results" aria-live="polite">
             <div class="result">
@@ -160,17 +157,13 @@
     <section class="section section-alt">
       <div class="container split">
         <div class="reveal">
-          <span class="eyebrow">Why this matters to you</span>
           <h2>Why we focused on college students</h2>
-          <p>College students use AI tools more than almost anyone, mostly for school. We use it to summarize readings, brainstorm essays, fix code and study for exams, and most of us (including us before this project) never really thought about what it takes to get each answer.</p>
-          <p>We're also going to be the workers and voters who decide how AI gets built, powered and regulated, so the habits we build now actually matter.</p>
-          <div class="callout">
-            <p><strong>We're not saying never use AI.</strong> We just think people should know what it costs, use it when it actually helps, and push for it to run on cleaner energy.</p>
-          </div>
+          <p>Honestly, because it's us. Students use AI constantly, to summarize readings, brainstorm essays, fix code and cram for exams. None of the three of us had really thought about where the answers come from until we started this project.</p>
+          <p>We're also the people who'll be working in, voting on and paying for whatever AI turns into. So it seems worth figuring out now.</p>
+          <p>We're not telling anyone to quit AI. We use it too. We just think people should know what it costs, use it when it actually helps, and push for it to run on cleaner power.</p>
         </div>
         <figure class="figure reveal">
           <img src="images/action-campus.svg" alt="Illustration of a college campus powered by solar panels and wind turbines, with students and a phone showing a checklist">
-          <figcaption>One of the goals of our call to action is a campus that runs on clean energy.</figcaption>
         </figure>
       </div>
     </section>
@@ -179,34 +172,30 @@
     <section class="section" id="explore">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Explore the issue</span>
           <h2>Dig into each part</h2>
         </div>
         <div class="cards reveal">
           <a class="card card-energy" href="energy.html">
             <div class="card-img"><img src="images/energy-grid.svg" alt=""></div>
             <div class="card-body">
-              <span class="eyebrow" style="color:var(--energy-deep)">Energy &amp; Carbon</span>
-              <h3>Where the power comes from</h3>
-              <p>How much electricity AI uses, why the demand is growing so fast, and the carbon emissions that come with it.</p>
+              <h3>Energy &amp; Carbon</h3>
+              <p>How much power AI uses, why that number keeps climbing, and where the power comes from.</p>
               <span class="card-link">Read more &rarr;</span>
             </div>
           </a>
           <a class="card card-water" href="water.html">
             <div class="card-img"><img src="images/water-cooling.svg" alt=""></div>
             <div class="card-body">
-              <span class="eyebrow" style="color:var(--water-deep)">Water &amp; Communities</span>
-              <h3>Who pays the cost</h3>
-              <p>How data centers use fresh water for cooling, often in places already dealing with drought, and what that means for people living nearby.</p>
+              <h3>Water &amp; Communities</h3>
+              <p>Why data centers need so much water, and what that means for the towns they're built in.</p>
               <span class="card-link">Read more &rarr;</span>
             </div>
           </a>
           <a class="card card-action" href="action.html">
             <div class="card-img"><img src="images/action-campus.svg" alt=""></div>
             <div class="card-body">
-              <span class="eyebrow" style="color:var(--action-deep)">Take Action</span>
-              <h3>What you can do</h3>
-              <p>Steps you can take to use AI more carefully and push schools and tech companies toward clean energy.</p>
+              <h3>Take Action</h3>
+              <p>Small changes to how you use AI, plus how to push schools and companies to do better.</p>
               <span class="card-link">Read more &rarr;</span>
             </div>
           </a>
