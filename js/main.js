@@ -48,6 +48,8 @@ if (calc) {
   const days = document.getElementById("days");
   const students = document.getElementById("students");
   const fmt = (n) => n.toLocaleString(undefined, { maximumFractionDigits: n < 10 ? 1 : 0 });
+  // Round to 2 significant figures so campus totals don't look more precise than they are.
+  const rough = (n) => fmt(Number(n.toPrecision(2)));
 
   const update = () => {
     const p = +prompts.value, d = +days.value, s = +students.value;
@@ -67,10 +69,10 @@ if (calc) {
     document.getElementById("r-bottles").textContent =
       `≈ ${fmt((total * ML_LOW) / BOTTLE_ML)}–${fmt((total * ML_HIGH) / BOTTLE_ML)} water bottles`;
 
-    const campusKwh = ((kwhLow + kwhHigh) / 2) * s;
-    const campusL = ((lLow + lHigh) / 2) * s;
+    // Same low-high range as above, scaled to the whole campus.
+    const mwhLow = (kwhLow * s) / 1000, mwhHigh = (kwhHigh * s) / 1000;
     document.getElementById("r-campus").textContent =
-      `${fmt(campusKwh / 1000)} MWh of electricity and ${fmt(campusL / 3.785)} gallons of water`;
+      `About ${rough(mwhLow)}–${rough(mwhHigh)} MWh of electricity and ${rough(lLow * s)}–${rough(lHigh * s)} liters of water`;
   };
 
   [prompts, days, students].forEach((input) => input.addEventListener("input", update));
