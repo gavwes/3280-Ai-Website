@@ -268,6 +268,8 @@ p { margin: 0 0 1em; }
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; counter-reset: step; }
 @media (max-width: 960px) { .steps { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+.steps.three { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 960px) { .steps.three { grid-template-columns: 1fr; } }
 .step {
   position: relative; padding: 28px 24px; border-radius: var(--radius);
   background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .1);
