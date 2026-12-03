@@ -32,8 +32,8 @@
       <div class="container hero-grid">
         <div>
           <span class="eyebrow">Energy &amp; Carbon</span>
-          <h1>AI is using more and more of our <em>electricity</em>.</h1>
-          <p class="lede">Data centers already use as much electricity as some entire countries. AI is making that number go up faster than utilities can build new power plants, and a lot of the new power still comes from fossil fuels.</p>
+          <h1>AI runs on <em>electricity</em>, and a lot of it.</h1>
+          <p class="lede">Data centers already use about as much power as some countries. AI is pushing that up fast, and a good chunk of the new power still comes from gas.</p>
         </div>
         <img class="hero-art" src="images/energy-grid.svg" alt="Illustration of a power plant and wind turbine sending electricity to rows of glowing server racks">
       </div>
@@ -43,11 +43,10 @@
     <section class="section">
       <div class="container split">
         <div class="reveal">
-          <span class="eyebrow">Why AI uses so much power</span>
-          <h2>Training vs. everyday use</h2>
-          <p><strong>Training</strong> a big AI model means running thousands of specialized chips (GPUs) nonstop for weeks or even months. That takes a huge amount of energy, but it only happens once per model.</p>
-          <p><strong>Inference</strong> is what happens every time someone actually uses the model, like sending a prompt, making an image, or getting an AI summary at the top of a search. Each one uses a small amount of energy, but it happens billions of times a day. Now that AI is being added to search engines, phones, email and study apps, inference is becoming the bigger part of the footprint.</p>
-          <p>Most of the electricity in a data center goes to the servers. A big chunk also goes to <strong>cooling</strong>, because almost every watt a chip uses turns into heat that has to go somewhere.</p>
+          <h2>Training vs. using it</h2>
+          <p>Training a big model means running thousands of GPUs around the clock for weeks or months. That's a huge one-time cost, except companies are always training the next model.</p>
+          <p>Then there's inference, which is just the fancy word for using it. Every prompt, every AI image, every AI summary at the top of Google. Each one is small. But it happens billions of times a day, and now it's built into almost every app we use, so this is the part that keeps growing.</p>
+          <p>And nearly all of that electricity turns into heat, which is why cooling is such a big deal (more on that on the <a href="water.html">next page</a>).</p>
         </div>
         <div class="reveal">
           <div class="table-wrap">
@@ -64,7 +63,7 @@
               </tbody>
             </table>
           </div>
-          <p class="calc-note" style="margin-top:12px">Estimates vary by model and data center. Chatbot range from Epoch AI (2025) and de Vries (2023); image generation from Luccioni et al. (2024).</p>
+          <p class="calc-note" style="margin-top:12px">One thing that surprised us is that a short chatbot answer can use about the same energy as a Google search. Long answers and image generation are where it adds up. Video is way worse. Numbers vary a lot by model, so treat these as ballparks. (Epoch AI, 2025; de Vries, 2023; Luccioni et al., 2024)</p>
         </div>
       </div>
     </section>
@@ -73,9 +72,8 @@
     <section class="section section-alt">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">How fast it's growing</span>
-          <h2>Demand could double by 2030</h2>
-          <p>The International Energy Agency expects data center electricity use to more than double by 2030, and AI is the main reason why. In the U.S., data centers' share of electricity could almost triple in about five years.</p>
+          <h2>It's growing fast</h2>
+          <p>The IEA expects data center electricity use to more than double by 2030, mostly because of AI. That's about 945 TWh, a little more than all of Japan uses in a year. In the U.S., data centers went from about 2% of electricity in 2018 to 4.4% in 2023, and could hit anywhere from 6.7% to 12% by 2028.</p>
         </div>
 
         <div class="split" style="align-items:start">
@@ -91,7 +89,7 @@
                 <div class="bar-track"><div class="bar-fill" data-width="100%">~945 TWh</div></div>
               </div>
             </div>
-            <figcaption>For comparison, 945 TWh is a little more than Japan uses in a whole year right now. Source: IEA (2025).</figcaption>
+            <figcaption>Source: IEA (2025).</figcaption>
           </div>
 
           <div class="figure reveal">
@@ -119,34 +117,12 @@
     <!-- Carbon -->
     <section class="section">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">The carbon connection</span>
-          <h2>Clean energy isn't keeping up</h2>
-          <p>How bad AI is for the climate depends a lot on where its electricity comes from. A data center running on wind and solar has a much smaller footprint than one running on coal or natural gas.</p>
+        <div class="section-head reveal" style="max-width:46em">
+          <h2>Where the power comes from matters</h2>
+          <p>A prompt answered by a data center running on wind is a lot cleaner than one running on coal. The problem is that data centers need power every hour of the day, and when the sun and wind aren't there, utilities usually fall back on natural gas. Some utilities have even delayed shutting down fossil plants because of data center demand. Georgia Power, for example, pushed back retiring two of its big coal plants to at least 2035.</p>
+          <p>It's happening here too. Santee Cooper and Dominion Energy South Carolina got approval to build a $5 billion gas plant at Canadys Station in Colleton County, and Santee Cooper has said new data centers are one of the reasons it needs that much power. The Sierra Club has argued the forecast counts data centers that may never get built, which would leave regular customers paying for it.</p>
+          <p>The big tech companies all have climate pledges, but Google reported in 2024 that its emissions were up about 48% since 2019, and Microsoft's were up about 29% since 2020, mostly from building out AI. That gap is a big part of why we think pushing for clean energy and transparency actually matters.</p>
         </div>
-        <div class="stats three reveal">
-          <div class="stat">
-            <div class="stat-num">24/7</div>
-            <p>Data centers need power all day and night. Since the sun and wind aren't always available, utilities often use natural gas plants to cover it.</p>
-          </div>
-          <div class="stat">
-            <div class="stat-num">Delayed</div>
-            <p>Some utilities have pushed back closing fossil fuel plants, or proposed new gas plants, to keep up with demand from new data centers.</p>
-          </div>
-          <div class="stat">
-            <div class="stat-num">Rising</div>
-            <p>Several big tech companies have reported that their total emissions went up over the last few years as they expanded AI, even though they made climate pledges.</p>
-          </div>
-        </div>
-        <div class="callout reveal">
-          <p><strong>Basically,</strong> the same AI prompt can have a very different carbon footprint depending on <em>when</em> and <em>where</em> it runs. That's why part of our call to action is pushing companies and universities to power data centers with clean energy and be open about it.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-tight section-dark">
-      <div class="container">
-        <p class="pull-quote reveal">"The cloud" is really just a building plugged into <span>your</span> power grid.</p>
       </div>
     </section>
 
@@ -159,6 +135,10 @@
           <li>You, J. (2025). <em>How much energy does ChatGPT use?</em> Epoch AI.</li>
           <li>de Vries, A. (2023). The growing energy footprint of artificial intelligence. <em>Joule, 7</em>(10), 2191&ndash;2194.</li>
           <li>Luccioni, S., Jernite, Y., &amp; Strubell, E. (2024). Power hungry processing: Watts driving the cost of AI deployment? <em>Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency</em>.</li>
+          <li>Popular Science. (2025). <em>Georgia was about to retire coal plants. Then came the data centers.</em> https://www.popsci.com/environment/georgia-was-about-to-retire-coal-plants-then-came-the-data-centers/</li>
+          <li>Live 5 News. (2025, October 24). Santee Cooper board approves natural gas plant at Canadys Station. https://www.live5news.com/2025/10/24/santee-cooper-board-approves-natural-gas-plant-at-canadys-station/</li>
+          <li>Sierra Club. (2026, April). <em>South Carolinians fret over price tag of proposed gas plant at PSC hearing</em>. https://www.sierraclub.org/press-releases/2026/04/south-carolinians-fret-over-price-tag-proposed-gas-plant-psc-hearing</li>
+          <li>NPR. (2024, July 12). AI brings soaring emissions for Google and Microsoft, a major contributor to climate change. <em>NPR</em>. https://www.npr.org/2024/07/12/g-s1-9545/ai-brings-soaring-emissions-for-google-and-microsoft-a-major-contributor-to-climate-chang</li>
         </ol>
       </div>
     </section>
